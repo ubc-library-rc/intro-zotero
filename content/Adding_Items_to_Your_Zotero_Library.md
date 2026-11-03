@@ -21,9 +21,9 @@ journal articles, web pages, etc.) as items in Zotero.
 
 # Using Zotero Connector via your web browser
 
-For this you need to [install the Zotero
+You need to [install the Zotero
 Connector](https://www.zotero.org/download) for Chrome, Firefox, Edge,
-or Safari, in addition to the Zotero desktop app.
+or Safari, in addition to installing the Zotero desktop app.
 
 The Zotero Connector’s save button is the most convenient and reliable
 way to add items with high-quality bibliographic metadata to your Zotero
@@ -47,7 +47,7 @@ style="width:3.91721in;height:0.43756in" />
 Clicking the save button will create an item in Zotero with the
 information it has identified.
 
-On many sites, Zotero will also save any PDF accessible from the page or
+On many sites, Zotero will also save any PDF that is accessible from the page, or
 an open-access PDF that can be found for the saved item.
 
 <img src="images/e7cc48661b183ffacfd6acc9505fb54878ae3d05.png"
@@ -80,8 +80,8 @@ webpages. You can disable this setting in the [<u>Zotero
 preferences</u>](https://www.zotero.org/support/preferences/general).
 
 Such snapshots and PDFs are stored as copies in [<u>Zotero data
-directory</u>](https://www.zotero.org/support/zotero_data), and appear
-as child items of the saved item.
+directory</u>](https://www.zotero.org/support/zotero_data), and will appear
+as child items under the saved item.
 
 ## PDFs
 
@@ -96,10 +96,10 @@ catalog entry, as described above, if there is one.
 If you save a PDF directly and Zotero isn’t able to retrieve metadata,
 it will leave the PDF as a standalone attachment. To add metadata,
 you’ll need to create a parent item, either by saving a regular
-bibliographic item and dragging the PDF on top of it or by
+bibliographic item and dragging the PDF on top of it, or by
 right-clicking on the PDF, choosing Create Parent Item, and entering an
 identifier such as a DOI or ISBN. If all else fails, you can click
-Manual Entry after selecting Create Parent Item and manually enter
+Manual Entry after selecting Create Parent Item, and manually enter
 metadata for the item.
 
 ## Multiple Web Search Results
@@ -120,7 +120,7 @@ style="width:6.07376in;height:3.31296in" />
 After you click the save button, a popup will appear indicating which
 Zotero collection the item is being saved to. If you want to save the
 item to a different collection or library, you can change the selection
-there, as well as enter tags to assign to the new item.
+in the popup window, and enter any tags you would like to assign to the new item.
 
 <img src="images/57ead785a99f52c2539c2601a8e1d97a3bf261e4.png"
 style="width:3.78178in;height:4.85484in" />
