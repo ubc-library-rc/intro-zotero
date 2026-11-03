@@ -24,11 +24,11 @@ moments to register for a free account
 your personal email rather than your UBC email to create an account. The
 reason is that for some folks, you will eventually lose access to your
 UBC email and then it is hard to access your account. If you have
-already used ubc email to create an account, you can add your personal
+already used a UBC email address to create an account, you can add your personal
 email as a backup. Password reset emails can only be sent to verified
-addresses on your Zotero account. To add backup email, go to your Zotero
-online account, click on your username and select settings. Then on the
-left pane select “Email” and add your backup email.
+addresses on your Zotero account. To add a backup email address, go to your Zotero
+online account, click on your username, and select settings. Then on the
+left pane select “Email” and add your backup email address.
 
 <img src="images/c439c0e0d3da4371fa546fc72b4dbb9e47ee3862.png"
 style="width:6.5in;height:3.90625in" />
