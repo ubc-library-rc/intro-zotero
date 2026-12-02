@@ -5,7 +5,7 @@ nav_order: 1
 published: true
 ---
 
-## Note: this workshop is in development and not yet complete.
+## Using Zotero for Citation Management
 
 Zotero is a free and open-source citation management tool that helps you collect, organize, cite, and share your research. It can be used as a bibliography builder to create reference lists in various citation styles, (APA, MLA, and other formats), and organize your citations by creating tags and collections. Anyone can get a Zotero account for free, and this workshop will tell you what you need to know to get started.  By the end of this workshop, you will know how to:
 
