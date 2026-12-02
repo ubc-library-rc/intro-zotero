@@ -1,9 +1,7 @@
 # Using Zotero for Citation Management
 ### UBC Library Research Commons
 
-:heavy_exclamation_mark: This workshop is in development and not yet complete. :heavy_exclamation_mark:
-
-Description: Add a short workshop description here (on one line starting with "Description:"). If the workshop is featured, this description will appear on the featured workshops web page.
+Description: This workshop is intended for beginner to intermediate users. During this session, participants will: Learn the best ways to use Zotero to keep all of your citations in order throughout your research; Gain tips and tricks to get the most out of Zotero and your citation management tracking process in general; understand how to generate a bibliography in Zotero; See how to share citations with colleagues; and Confirm whether Zotero is the right citation management tool for your research.
 
 Link to workshop: https://ubc-library-rc.github.io/intro-zotero
 
