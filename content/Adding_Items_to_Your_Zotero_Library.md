@@ -1,7 +1,7 @@
 ---
  layout: default
  title: "Adding Items to Your Zotero Library" 
- nav_order: 4
+ nav_order: 5
 ---
 
 # Building Your Zotero Library
